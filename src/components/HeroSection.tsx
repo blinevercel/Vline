@@ -20,7 +20,7 @@ const HeroSection = () => {
           className="w-full h-full object-cover"
           loading="eager"
         />
-        <div className="absolute inset-0 bg-navy-dark/30" />
+        <div className="absolute inset-0 bg-navy-dark/70" />
       </div>
 
       {/* Content */}
@@ -32,8 +32,8 @@ const HeroSection = () => {
             transition={{ duration: 0.8 }}
             className="text-5xl md:text-7xl font-black leading-[0.95] tracking-tight text-primary-foreground mb-6"
           >
-            Tu producto<br />merece una primera<br />
-            <span className="text-accent">impresión inolvidable</span>
+            Empaques<br />premium.<br />
+            <span className="text-accent">Entrega rápida.</span>
           </motion.h1>
 
           <motion.p
@@ -42,7 +42,7 @@ const HeroSection = () => {
             transition={{ duration: 0.8, delay: 0.3 }}
             className="text-lg md:text-xl text-primary-foreground/80 mb-10 max-w-lg leading-relaxed"
           >
-            Empaques que hablan de tu marca antes de que el cliente abra la caja. Hechos para impactar. Entregados a tiempo.
+            Eleva tu marca con soluciones de empaques personalizados. Calidad premium, entrega puntual.
           </motion.p>
 
           <motion.div
