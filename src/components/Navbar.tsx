@@ -5,10 +5,10 @@ import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const navLinks = [
-  { label: "Services", href: "#services" },
-  { label: "About", href: "#about" },
-  { label: "Gallery", href: "#gallery" },
-  { label: "Support", href: "#contact" },
+  { label: "Servicios", href: "#services" },
+  { label: "Nosotros", href: "#about" },
+  { label: "Galería", href: "#gallery" },
+  { label: "Contacto", href: "#contact" },
 ];
 
 const Navbar = () => {
@@ -52,7 +52,7 @@ const Navbar = () => {
             </button>
           ))}
           <Button variant="cta" size="sm" onClick={() => scrollTo("#quote")}>
-            Get a quote
+            Solicitar cotización
           </Button>
         </div>
 
@@ -83,7 +83,7 @@ const Navbar = () => {
               </button>
             ))}
             <Button variant="cta" size="sm" onClick={() => scrollTo("#quote")} className="mt-2">
-              Get a quote
+              Solicitar cotización
             </Button>
           </div>
         </div>

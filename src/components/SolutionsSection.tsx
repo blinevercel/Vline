@@ -9,18 +9,18 @@ import { motion } from "framer-motion";
 
 const solutions = [
   {
-    title: "Premium packaging solutions",
+    title: "Soluciones de empaques premium",
     description:
-      "Custom luxury packaging designed to elevate your brand presentation. From product boxes to gift packaging, we craft every detail with precision.",
+      "Empaques de lujo personalizados diseñados para elevar la presentación de tu marca. Desde cajas de producto hasta empaques de regalo, elaboramos cada detalle con precisión.",
     image: solutionsPackaging,
-    alt: "Premium custom packaging boxes",
+    alt: "Empaques personalizados premium",
   },
   {
-    title: "Corporate branding solutions",
+    title: "Soluciones de branding corporativo",
     description:
-      "Packaging and branding materials for product launches, corporate events, and brand identity. Make every touchpoint memorable.",
+      "Materiales de empaques y branding para lanzamientos de productos, eventos corporativos e identidad de marca. Haz memorable cada punto de contacto.",
     image: solutionsBranding,
-    alt: "Corporate branded packaging and bags",
+    alt: "Empaques y bolsas con marca corporativa",
   },
   {
     title: "Servicio de Car Wrapping",
@@ -69,7 +69,7 @@ const SolutionsSection = () => {
                 <h3 className="text-2xl font-bold text-foreground mb-3">{sol.title}</h3>
                 <p className="text-muted-foreground leading-relaxed mb-6">{sol.description}</p>
                 <Button variant="cta" onClick={() => scrollTo("#quote")}>
-                  Request a quote
+                  Solicitar cotización
                   <ArrowRight className="ml-2 h-4 w-4" />
                 </Button>
               </div>

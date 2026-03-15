@@ -28,7 +28,7 @@ const GallerySection = () => {
             viewport={{ once: false }}
             className="text-4xl md:text-5xl font-black tracking-tight text-foreground mb-4"
           >
-            Gallery of<br />premium finishes
+            Galería de<br />acabados premium
           </motion.h2>
           <motion.p
             initial={{ opacity: 0, y: 30 }}
@@ -37,7 +37,7 @@ const GallerySection = () => {
             viewport={{ once: false }}
             className="text-lg text-muted-foreground max-w-xl mx-auto"
           >
-            Explore our latest packaging and finishing projects.
+            Explora nuestros últimos proyectos de empaques y acabados.
           </motion.p>
         </div>
         <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
