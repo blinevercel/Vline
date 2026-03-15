@@ -112,16 +112,12 @@ const QuoteSection = () => {
                   <option value="other">Otro</option>
                 </select>
               </div>
-              <div className="flex flex-col sm:flex-row gap-3 pt-2">
-                <Button type="submit" variant="cta" size="lg" className="flex-1">
-                  <Send className="mr-2 h-4 w-4" />
-                  Enviar cotización
-                </Button>
+              <div className="pt-2">
                 <Button
-                  variant="navy"
+                  variant="cta"
                   size="lg"
                   asChild
-                  className="flex-1"
+                  className="w-full flex items-center justify-center cursor-pointer"
                   onClick={() => {
                     const message = `Hola, mi nombre es ${form.name || "[Tu Nombre]"} de la empresa ${form.company || "[Tu Empresa]"}. Me gustaría solicitar una cotización para un proyecto de tipo: ${form.projectType || "[Tipo de proyecto]"}. Mi correo es: ${form.email || "[Tu Correo]"}.`;
                     const whatsappUrl = `https://wa.me/1234567890?text=${encodeURIComponent(message)}`;
@@ -129,8 +125,8 @@ const QuoteSection = () => {
                   }}
                 >
                   <button type="button">
-                    <MessageCircle className="mr-2 h-4 w-4" />
-                    WhatsApp
+                    <MessageCircle className="mr-2 h-5 w-5" />
+                    Solicitar cotización por whatsapp
                   </button>
                 </Button>
               </div>
