@@ -9,30 +9,30 @@ import { motion } from "framer-motion";
 
 const solutions = [
   {
-    title: "Soluciones de empaques premium",
+    title: "Empaques premium",
     description:
-      "Empaques de lujo personalizados diseñados para elevar la presentación de tu marca. Desde cajas de producto hasta empaques de regalo, elaboramos cada detalle con precisión.",
+      "Cajas, packaging de regalo y presentaciones de producto que hacen que tu marca se vea exactamente como la imaginas.",
     image: solutionsPackaging,
     alt: "Empaques personalizados premium",
   },
   {
-    title: "Soluciones de branding corporativo",
+    title: "Branding corporativo",
     description:
-      "Materiales de empaques y branding para lanzamientos de productos, eventos corporativos e identidad de marca. Haz memorable cada punto de contacto.",
+      "Materiales para eventos, lanzamientos e identidad de marca — para que cada punto de contacto con tu cliente diga algo sobre quién eres.",
     image: solutionsBranding,
     alt: "Empaques y bolsas con marca corporativa",
   },
   {
     title: "Servicio de Car Wrapping",
     description:
-      "Elevamos la estética de tu vehículo al siguiente nivel. Especialistas en car wrapping de alta gama — totalmente reversible, infinidad de colores y acabados, protege la pintura original.",
+      "Elevamos la estética de tu vehículo al siguiente nivel. Especialistas en car wrapping de alta gama, infinidad de colores y acabados, protege la pintura original.",
     image: solucionescar,
     alt: "Servicio de car wrapping premium",
   },
   {
     title: "Diseño Personalizado",
     description:
-      "Creamos el diseño perfecto para tu producto o vehículo. Desde el concepto hasta la producción final, nuestro equipo da vida a tu visión con materiales y acabados premium.",
+      "Del concepto a la pieza final. Diseñamos empaques y materiales a medida para que el resultado sea exactamente lo que tenías en mente.",
     image: solucionescolores,
     alt: "Diseño personalizado y branding premium",
   },
