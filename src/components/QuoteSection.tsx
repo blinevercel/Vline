@@ -120,7 +120,7 @@ const QuoteSection = () => {
                   className="w-full flex items-center justify-center cursor-pointer"
                   onClick={() => {
                     const message = `Hola, mi nombre es ${form.name || "[Tu Nombre]"} de la empresa ${form.company || "[Tu Empresa]"}. Me gustaría solicitar una cotización para un proyecto de tipo: ${form.projectType || "[Tipo de proyecto]"}. Mi correo es: ${form.email || "[Tu Correo]"}.`;
-                    const whatsappUrl = `https://wa.me/1234567890?text=${encodeURIComponent(message)}`;
+                    const whatsappUrl = `https://wa.me/933784597?text=${encodeURIComponent(message)}`;
                     window.open(whatsappUrl, "_blank", "noopener,noreferrer");
                   }}
                 >

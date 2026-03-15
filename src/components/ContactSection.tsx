@@ -123,7 +123,7 @@ const ContactSection = () => {
             className="w-full flex items-center justify-center cursor-pointer"
             onClick={() => {
               const message = `Hola, mi nombre es ${form.name || "[Tu Nombre]"} de la empresa ${form.company || "[Tu Empresa]"}. Me gustaría solicitar una cotización para un proyecto de tipo: ${form.timeline || "[Tiempo de proyecto]"}. Tengo un presupuesto de ${form.budget || "[Presupuesto]"} Mi correo de contacto es: ${form.email || "[Tu Correo]"}, el cual deseo lo siguiente ${form.message || "[mensaje]"}`;
-              const whatsappUrl = `https://wa.me/1234567890?text=${encodeURIComponent(message)}`;
+              const whatsappUrl = `https://wa.me/933784597?text=${encodeURIComponent(message)}`;
               window.open(whatsappUrl, "_blank", "noopener,noreferrer");
             }}
           >
