@@ -6,7 +6,7 @@ const ValueProposition = () => {
   return (
     <section id="about" className="py-24 lg:py-32 bg-background">
       <div className="container mx-auto px-4 lg:px-8 text-center">
-        
+
         <motion.p
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -48,7 +48,7 @@ const ValueProposition = () => {
             <div className="w-14 h-14 rounded-full bg-primary flex items-center justify-center">
               <Package className="h-6 w-6 text-primary-foreground" />
             </div>
-            <h3 className="text-xl font-bold text-foreground">Artesanía Premium</h3>
+            <h3 className="text-xl font-bold text-foreground">Acabados Premium</h3>
             <p className="text-muted-foreground leading-relaxed">
               Cada empaque es elaborado con precisión usando materiales premium, asegurando que tu marca destaque.
             </p>
