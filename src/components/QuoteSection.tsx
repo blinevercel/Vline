@@ -117,11 +117,21 @@ const QuoteSection = () => {
                   <Send className="mr-2 h-4 w-4" />
                   Enviar cotización
                 </Button>
-                <Button variant="navy" size="lg" asChild className="flex-1">
-                  <a href="https://wa.me/1234567890" target="_blank" rel="noopener noreferrer">
+                <Button
+                  variant="navy"
+                  size="lg"
+                  asChild
+                  className="flex-1"
+                  onClick={() => {
+                    const message = `Hola, mi nombre es ${form.name || "[Tu Nombre]"} de la empresa ${form.company || "[Tu Empresa]"}. Me gustaría solicitar una cotización para un proyecto de tipo: ${form.projectType || "[Tipo de proyecto]"}. Mi correo es: ${form.email || "[Tu Correo]"}.`;
+                    const whatsappUrl = `https://wa.me/1234567890?text=${encodeURIComponent(message)}`;
+                    window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+                  }}
+                >
+                  <button type="button">
                     <MessageCircle className="mr-2 h-4 w-4" />
                     WhatsApp
-                  </a>
+                  </button>
                 </Button>
               </div>
             </form>

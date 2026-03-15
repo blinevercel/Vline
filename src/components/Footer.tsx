@@ -59,7 +59,7 @@ const Footer = () => {
             <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/50 hover:text-accent transition-colors" aria-label="Instagram">
               <Instagram className="h-5 w-5" />
             </a>
-            <a href="https://wa.me/1234567890" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/50 hover:text-accent transition-colors" aria-label="WhatsApp">
+            <a href="https://wa.me/1234567890?text=Hola%2C%20soy%20de%20%5BEmpresa%5D%20y%20tengo%20un%20presupuesto%20aproximado%20de%20%5BPresupuesto%5D.%20%5BMensaje%5D" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/50 hover:text-accent transition-colors" aria-label="WhatsApp">
               <MessageCircle className="h-5 w-5" />
             </a>
           </div>
