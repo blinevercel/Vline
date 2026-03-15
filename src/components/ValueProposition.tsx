@@ -14,7 +14,7 @@ const ValueProposition = () => {
           viewport={{ once: false }}
           className="text-sm font-semibold tracking-widest uppercase text-muted-foreground mb-4"
         >
-          Nuestra Promesa
+          Por qué elegirnos
         </motion.p>
 
         <motion.h2
@@ -24,7 +24,7 @@ const ValueProposition = () => {
           viewport={{ once: false }}
           className="text-4xl md:text-5xl font-black tracking-tight text-foreground mb-6"
         >
-          Calidad premium.<br />Entrega rápida.
+          Pequeños en equipo.<br />Grandes en resultado.
         </motion.h2>
 
         <motion.p
@@ -34,7 +34,7 @@ const ValueProposition = () => {
           viewport={{ once: false }}
           className="text-lg text-muted-foreground max-w-2xl mx-auto mb-16"
         >
-          Combinamos artesanía meticulosa con producción optimizada para entregar soluciones de empaques excepcionales que cumplen con tus plazos.
+          No somos gigantes. Somos obsesivos. Cada empaque que sale de aquí lleva nuestro nombre, nuestra reputación, y la promesa de que tu producto merece nada menos que excelencia. Eso es lo que hacemos todos los días.
         </motion.p>
 
         <div className="grid md:grid-cols-2 gap-8 max-w-3xl mx-auto">
@@ -48,9 +48,9 @@ const ValueProposition = () => {
             <div className="w-14 h-14 rounded-full bg-primary flex items-center justify-center">
               <Package className="h-6 w-6 text-primary-foreground" />
             </div>
-            <h3 className="text-xl font-bold text-foreground">Artesanía Premium</h3>
+            <h3 className="text-xl font-bold text-foreground">Calidad sin compromisos</h3>
             <p className="text-muted-foreground leading-relaxed">
-              Cada empaque es elaborado con precisión usando materiales premium, asegurando que tu marca destaque.
+              Somos jóvenes pero no nuevos en esto. Cada material, cada proceso, cada detalle se ejecuta con el rigor de quien sabe que solo existe una forma de hacerlo: bien. Tu empaque será exactamente como debe ser.
             </p>
           </motion.div>
 
@@ -64,9 +64,9 @@ const ValueProposition = () => {
             <div className="w-14 h-14 rounded-full bg-accent flex items-center justify-center">
               <Truck className="h-6 w-6 text-accent-foreground" />
             </div>
-            <h3 className="text-xl font-bold text-foreground">Entrega Rápida</h3>
+            <h3 className="text-xl font-bold text-foreground">Entrega que respeta tu tiempo</h3>
             <p className="text-muted-foreground leading-relaxed">
-              Cronogramas de producción confiables sin comprometer la calidad. Tu empaque, entregado a tiempo.
+              Entendemos que tu urgencia es real. Por eso no prometemos lo imposible, pero lo que prometemos lo hacemos con precisión. Cronograma firme, excelencia garantizada, sin excusas.
             </p>
           </motion.div>
         </div>

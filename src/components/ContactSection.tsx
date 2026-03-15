@@ -33,11 +33,11 @@ const ContactSection = () => {
           viewport={{ once: false }}
           className="text-center mb-12"
         >
-          <p className="text-sm font-semibold tracking-widest uppercase text-muted-foreground mb-4">Contacto</p>
+          <p className="text-sm font-semibold tracking-widest uppercase text-muted-foreground mb-4">Hablemos</p>
           <h2 className="text-4xl md:text-5xl font-black tracking-tight text-foreground mb-4">
-            Conectemos.<br />Respuesta rápida.
+            Estamos aquí para<br />tus preguntas. Y tus locuras.
           </h2>
-          <p className="text-muted-foreground">Contáctanos para cotizaciones o preguntas.</p>
+          <p className="text-muted-foreground">No somos un formulario. Somos personas que entienden lo que necesitas porque ya lo hemos visto todo. Escribe sin filtros. Responderemos rápido.</p>
         </motion.div>
 
         <motion.form

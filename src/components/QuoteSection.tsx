@@ -38,20 +38,20 @@ const QuoteSection = () => {
             <div className="absolute inset-0 bg-navy-dark/60" />
             <div className="relative z-10 p-8 lg:p-12">
               <h2 className="text-3xl md:text-4xl font-black text-primary-foreground mb-4">
-                Solicita tu<br />cotización personalizada ahora
+                Cuéntanos tu idea.<br />Hacemos magia.
               </h2>
               <div className="space-y-3 mt-6">
                 <div className="flex items-center gap-3 text-primary-foreground/80 text-sm">
                   <CheckCircle className="h-4 w-4 text-accent" />
-                  <span>Empaques adaptados para cada proyecto</span>
+                  <span>Tu marca, presentada exactamente como la imaginaste</span>
                 </div>
                 <div className="flex items-center gap-3 text-primary-foreground/80 text-sm">
                   <Zap className="h-4 w-4 text-accent" />
-                  <span>Entrega rápida. Confiable.</span>
+                  <span>Cronograma que puedes confiar. Siempre.</span>
                 </div>
                 <div className="flex items-center gap-3 text-primary-foreground/80 text-sm">
                   <Shield className="h-4 w-4 text-accent" />
-                  <span>Branding web que destaca</span>
+                  <span>Atención desde el primer correo hasta el último detalle</span>
                 </div>
               </div>
             </div>

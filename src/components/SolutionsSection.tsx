@@ -11,21 +11,21 @@ const solutions = [
   {
     title: "Soluciones de empaques premium",
     description:
-      "Empaques de lujo personalizados diseñados para elevar la presentación de tu marca. Desde cajas de producto hasta empaques de regalo, elaboramos cada detalle con precisión.",
+      "Ese momento cuando alguien abre tu caja y se detiene. Ese es el trabajo. Cada línea, cada material, cada acabado, pensado para que tu marca sea irresistible.",
     image: solutionsPackaging,
     alt: "Empaques personalizados premium",
   },
   {
     title: "Soluciones de branding corporativo",
     description:
-      "Materiales de empaques y branding para lanzamientos de productos, eventos corporativos e identidad de marca. Haz memorable cada punto de contacto.",
+      "Tu lanzamiento solo pasa una vez. Haz que contar lo que sucedió sea más importante que la experiencia misma. Empaques que generan momentos memorables.",
     image: solutionsBranding,
     alt: "Empaques y bolsas con marca corporativa",
   },
   {
     title: "Servicio de Car Wrapping",
     description:
-      "Elevamos la estética de tu vehículo al siguiente nivel. Especialistas en car wrapping de alta gama — totalmente reversible, infinidad de colores y acabados, protege la pintura original.",
+      "Tu vehículo es tu firma en la calle. Hazlo inolvidable. Car wrapping premium que transforma, protege y deja una marca. Siempre reversible, siempre tuyo.",
     image: solucionescar,
     alt: "Servicio de car wrapping premium",
   },

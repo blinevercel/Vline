@@ -21,7 +21,7 @@ const Footer = () => {
           >
             <h3 className="text-xl font-bold mb-3">Premier Pack & Wrap</h3>
             <p className="text-primary-foreground/60 text-sm max-w-sm leading-relaxed">
-              Empaques personalizados premium elaborados para marcas que exigen calidad y velocidad.
+              Creamos empaques para marcas que saben lo que quieren. Y lo quieren ya.
             </p>
           </motion.div>
           {Object.entries(footerLinks).map(([category, links], index) => (
