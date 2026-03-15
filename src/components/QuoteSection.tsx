@@ -20,7 +20,7 @@ const QuoteSection = () => {
     <section id="quote" className="py-24 lg:py-32 bg-secondary">
       <div className="container mx-auto px-4 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-8 items-stretch">
-          
+
           {/* Left - Image + info */}
           <motion.div
             initial={{ opacity: 0, x: -60 }}
@@ -105,9 +105,9 @@ const QuoteSection = () => {
                   required
                 >
                   <option value="">Seleccionar un tipo...</option>
-                  <option value="luxury">Empaques de lujo</option>
+                  <option value="luxury">Empaques</option>
                   <option value="corporate">Branding corporativo</option>
-                  <option value="prototype">Prototipos</option>
+                  <option value="prototype">Car Wrapping</option>
                   <option value="boutique">Empaques boutique</option>
                   <option value="other">Otro</option>
                 </select>
