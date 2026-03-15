@@ -20,7 +20,7 @@ const HeroSection = () => {
           className="w-full h-full object-cover"
           loading="eager"
         />
-        <div className="absolute inset-0 bg-navy-dark/70" />
+        <div className="absolute inset-0 bg-navy-dark/30" />
       </div>
 
       {/* Content */}
