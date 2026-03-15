@@ -32,8 +32,8 @@ const HeroSection = () => {
             transition={{ duration: 0.8 }}
             className="text-5xl md:text-7xl font-black leading-[0.95] tracking-tight text-primary-foreground mb-6"
           >
-            Premium<br />packaging.<br />
-            <span className="text-accent">Fast delivery.</span>
+            Empaques<br />premium.<br />
+            <span className="text-accent">Entrega rápida.</span>
           </motion.h1>
 
           <motion.p
@@ -42,7 +42,7 @@ const HeroSection = () => {
             transition={{ duration: 0.8, delay: 0.3 }}
             className="text-lg md:text-xl text-primary-foreground/80 mb-10 max-w-lg leading-relaxed"
           >
-            Elevate your brand with custom-crafted packaging solutions. Premium quality, delivered on time.
+            Eleva tu marca con soluciones de empaques personalizados. Calidad premium, entrega puntual.
           </motion.p>
 
           <motion.div
@@ -52,7 +52,7 @@ const HeroSection = () => {
             className="flex flex-wrap gap-4"
           >
             <Button variant="hero-cta" size="lg" onClick={() => scrollTo("#quote")}>
-              Get a quote
+              Solicitar cotización
             </Button>
             <Button variant="hero-outline" size="lg" asChild>
               <a href="https://wa.me/1234567890" target="_blank" rel="noopener noreferrer">

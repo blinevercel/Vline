@@ -14,7 +14,7 @@ const ValueProposition = () => {
           viewport={{ once: false }}
           className="text-sm font-semibold tracking-widest uppercase text-muted-foreground mb-4"
         >
-          Our Promise
+          Nuestra Promesa
         </motion.p>
 
         <motion.h2
@@ -24,7 +24,7 @@ const ValueProposition = () => {
           viewport={{ once: false }}
           className="text-4xl md:text-5xl font-black tracking-tight text-foreground mb-6"
         >
-          Premium quality.<br />Fast delivery.
+          Calidad premium.<br />Entrega rápida.
         </motion.h2>
 
         <motion.p
@@ -34,7 +34,7 @@ const ValueProposition = () => {
           viewport={{ once: false }}
           className="text-lg text-muted-foreground max-w-2xl mx-auto mb-16"
         >
-          We combine meticulous craftsmanship with streamlined production to deliver exceptional packaging solutions that meet your timeline.
+          Combinamos artesanía meticulosa con producción optimizada para entregar soluciones de empaques excepcionales que cumplen con tus plazos.
         </motion.p>
 
         <div className="grid md:grid-cols-2 gap-8 max-w-3xl mx-auto">
@@ -48,9 +48,9 @@ const ValueProposition = () => {
             <div className="w-14 h-14 rounded-full bg-primary flex items-center justify-center">
               <Package className="h-6 w-6 text-primary-foreground" />
             </div>
-            <h3 className="text-xl font-bold text-foreground">Premium Craftsmanship</h3>
+            <h3 className="text-xl font-bold text-foreground">Artesanía Premium</h3>
             <p className="text-muted-foreground leading-relaxed">
-              Every package is crafted with precision using premium materials, ensuring your brand stands out.
+              Cada empaque es elaborado con precisión usando materiales premium, asegurando que tu marca destaque.
             </p>
           </motion.div>
 
@@ -64,9 +64,9 @@ const ValueProposition = () => {
             <div className="w-14 h-14 rounded-full bg-accent flex items-center justify-center">
               <Truck className="h-6 w-6 text-accent-foreground" />
             </div>
-            <h3 className="text-xl font-bold text-foreground">Fast Turnaround</h3>
+            <h3 className="text-xl font-bold text-foreground">Entrega Rápida</h3>
             <p className="text-muted-foreground leading-relaxed">
-              Reliable production timelines without compromising on quality. Your packaging, delivered on time.
+              Cronogramas de producción confiables sin comprometer la calidad. Tu empaque, entregado a tiempo.
             </p>
           </motion.div>
         </div>

@@ -12,7 +12,7 @@ const QuoteSection = () => {
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    toast.success("Quote request sent! We'll be in touch shortly.");
+    toast.success("¡Solicitud de cotización enviada! Nos pondremos en contacto pronto.");
     setForm({ name: "", company: "", email: "", projectType: "" });
   };
 
@@ -38,20 +38,20 @@ const QuoteSection = () => {
             <div className="absolute inset-0 bg-navy-dark/60" />
             <div className="relative z-10 p-8 lg:p-12">
               <h2 className="text-3xl md:text-4xl font-black text-primary-foreground mb-4">
-                Request your<br />custom quote now
+                Solicita tu<br />cotización personalizada ahora
               </h2>
               <div className="space-y-3 mt-6">
                 <div className="flex items-center gap-3 text-primary-foreground/80 text-sm">
                   <CheckCircle className="h-4 w-4 text-accent" />
-                  <span>Tailored packaging for every project</span>
+                  <span>Empaques adaptados para cada proyecto</span>
                 </div>
                 <div className="flex items-center gap-3 text-primary-foreground/80 text-sm">
                   <Zap className="h-4 w-4 text-accent" />
-                  <span>Fast turnaround. Reliable delivery.</span>
+                  <span>Entrega rápida. Confiable.</span>
                 </div>
                 <div className="flex items-center gap-3 text-primary-foreground/80 text-sm">
                   <Shield className="h-4 w-4 text-accent" />
-                  <span>Website branding that stands out</span>
+                  <span>Branding web que destaca</span>
                 </div>
               </div>
             </div>
@@ -67,55 +67,55 @@ const QuoteSection = () => {
           >
             <form onSubmit={handleSubmit} className="space-y-5">
               <div>
-                <label className="text-sm font-medium text-foreground mb-1.5 block">Name</label>
+                <label className="text-sm font-medium text-foreground mb-1.5 block">Nombre</label>
                 <Input
                   value={form.name}
                   onChange={(e) => setForm({ ...form, name: e.target.value })}
-                  placeholder="Your full name"
+                  placeholder="Tu nombre completo"
                   required
                   className="bg-secondary border-border"
                 />
               </div>
               <div>
-                <label className="text-sm font-medium text-foreground mb-1.5 block">Company</label>
+                <label className="text-sm font-medium text-foreground mb-1.5 block">Empresa</label>
                 <Input
                   value={form.company}
                   onChange={(e) => setForm({ ...form, company: e.target.value })}
-                  placeholder="Your company name"
+                  placeholder="Nombre de tu empresa"
                   className="bg-secondary border-border"
                 />
               </div>
               <div>
-                <label className="text-sm font-medium text-foreground mb-1.5 block">Email</label>
+                <label className="text-sm font-medium text-foreground mb-1.5 block">Correo</label>
                 <Input
                   type="email"
                   value={form.email}
                   onChange={(e) => setForm({ ...form, email: e.target.value })}
-                  placeholder="your@email.com"
+                  placeholder="tu@correo.com"
                   required
                   className="bg-secondary border-border"
                 />
               </div>
               <div>
-                <label className="text-sm font-medium text-foreground mb-1.5 block">Project type</label>
+                <label className="text-sm font-medium text-foreground mb-1.5 block">Tipo de proyecto</label>
                 <select
                   value={form.projectType}
                   onChange={(e) => setForm({ ...form, projectType: e.target.value })}
                   className="w-full h-10 rounded-md border border-border bg-secondary px-3 text-sm text-foreground"
                   required
                 >
-                  <option value="">Select a type...</option>
-                  <option value="luxury">Luxury packaging</option>
-                  <option value="corporate">Corporate branding</option>
-                  <option value="prototype">Prototypes</option>
-                  <option value="boutique">Boutique packaging</option>
-                  <option value="other">Other</option>
+                  <option value="">Seleccionar un tipo...</option>
+                  <option value="luxury">Empaques de lujo</option>
+                  <option value="corporate">Branding corporativo</option>
+                  <option value="prototype">Prototipos</option>
+                  <option value="boutique">Empaques boutique</option>
+                  <option value="other">Otro</option>
                 </select>
               </div>
               <div className="flex flex-col sm:flex-row gap-3 pt-2">
                 <Button type="submit" variant="cta" size="lg" className="flex-1">
                   <Send className="mr-2 h-4 w-4" />
-                  Send quote
+                  Enviar cotización
                 </Button>
                 <Button variant="navy" size="lg" asChild className="flex-1">
                   <a href="https://wa.me/1234567890" target="_blank" rel="noopener noreferrer">

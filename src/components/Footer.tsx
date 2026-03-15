@@ -3,8 +3,8 @@ import { Instagram, MessageCircle } from "lucide-react";
 import { motion } from "framer-motion";
 
 const footerLinks = {
-  Services: ["Production", "Prototypes", "Logistics"],
-  Design: ["Finishes", "Corporate", "Support"],
+  Servicios: ["Producción", "Prototipos", "Logística"],
+  Diseño: ["Acabados", "Corporativo", "Soporte"],
 };
 
 const Footer = () => {
@@ -21,7 +21,7 @@ const Footer = () => {
           >
             <h3 className="text-xl font-bold mb-3">Premier Pack & Wrap</h3>
             <p className="text-primary-foreground/60 text-sm max-w-sm leading-relaxed">
-              Premium custom packaging crafted for brands that demand quality and speed.
+              Empaques personalizados premium elaborados para marcas que exigen calidad y velocidad.
             </p>
           </motion.div>
           {Object.entries(footerLinks).map(([category, links], index) => (
@@ -53,7 +53,7 @@ const Footer = () => {
           className="border-t border-primary-foreground/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4"
         >
           <p className="text-sm text-primary-foreground/50">
-            © {new Date().getFullYear()} Premier Pack & Wrap. All rights reserved.
+            © {new Date().getFullYear()} Premier Pack & Wrap. Todos los derechos reservados.
           </p>
           <div className="flex items-center gap-4">
             <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/50 hover:text-accent transition-colors" aria-label="Instagram">
