@@ -19,7 +19,7 @@ const Footer = () => {
             viewport={{ once: false }}
             className="md:col-span-2"
           >
-            <h3 className="text-xl font-bold mb-3">Premier Pack & Wrap</h3>
+            <img src="/logo.png" alt="B-Line Studio Logo" className="h-10 w-auto object-contain mb-4" />
             <p className="text-primary-foreground/60 text-sm max-w-sm leading-relaxed">
               Empaques personalizados premium elaborados para marcas que exigen calidad y velocidad.
             </p>

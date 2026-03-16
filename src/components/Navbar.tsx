@@ -34,8 +34,8 @@ const Navbar = () => {
       }`}
     >
       <div className="container mx-auto flex items-center justify-between h-16 px-4 lg:px-8">
-        <a href="#" className={`text-xl font-bold tracking-tight ${isScrolled ? "text-primary" : "text-primary-foreground"}`}>
-          Premier Pack & Wrap
+        <a href="#" className="flex items-center gap-2">
+          <img src="/logo.png" alt="B-Line Studio Logo" className="h-8 md:h-10 w-auto object-contain" />
         </a>
 
         {/* Desktop */}
