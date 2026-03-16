@@ -48,9 +48,8 @@ const GallerySection = () => {
               whileInView={{ opacity: 1, scale: 1 }}
               transition={{ duration: 0.5, delay: i * 0.1 }}
               viewport={{ once: false }}
-              className={`overflow-hidden rounded-xl ${
-                i === 0 || i === 3 ? "md:row-span-2 aspect-[3/4]" : "aspect-square"
-              }`}
+              className={`overflow-hidden rounded-xl ${i === 0 || i === 3 ? "md:row-span-2 aspect-[3/4]" : "aspect-square"
+                }`}
             >
               <img
                 src={img.src.src}

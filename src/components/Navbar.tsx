@@ -29,13 +29,12 @@ const Navbar = () => {
 
   return (
     <nav
-      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
-        isScrolled ? "bg-background/95 backdrop-blur-md shadow-sm" : "bg-transparent"
-      }`}
+      className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${isScrolled ? "bg-background/95 backdrop-blur-md shadow-sm" : "bg-transparent"
+        }`}
     >
       <div className="container mx-auto flex items-center justify-between h-16 px-4 lg:px-8">
         <a href="#" className="flex items-center gap-2">
-          <img src="/logo.png" alt="B-Line Studio Logo" className="h-8 md:h-10 w-auto object-contain" />
+          <img src="/bline-logo.png" alt="B-Line Studio Logo" className="h-8 md:h-10 w-auto object-contain" />
         </a>
 
         {/* Desktop */}
@@ -44,9 +43,8 @@ const Navbar = () => {
             <button
               key={link.href}
               onClick={() => scrollTo(link.href)}
-              className={`text-sm font-medium transition-colors hover:text-accent ${
-                isScrolled ? "text-foreground" : "text-primary-foreground/80"
-              }`}
+              className={`text-sm font-medium transition-colors hover:text-accent ${isScrolled ? "text-foreground" : "text-primary-foreground/80"
+                }`}
             >
               {link.label}
             </button>
