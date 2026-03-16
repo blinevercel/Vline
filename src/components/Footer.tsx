@@ -19,7 +19,7 @@ const Footer = () => {
             viewport={{ once: false }}
             className="md:col-span-2"
           >
-            <img src="/logo.png" alt="B-Line Studio Logo" className="h-10 w-auto object-contain mb-4" />
+            <img src="/bline-logo.png" alt="B-Line Studio Logo" className="h-10 w-auto object-contain mb-4" />
             <p className="text-primary-foreground/60 text-sm max-w-sm leading-relaxed">
               Empaques personalizados premium elaborados para marcas que exigen calidad y velocidad.
             </p>
@@ -59,7 +59,7 @@ const Footer = () => {
             <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/50 hover:text-accent transition-colors" aria-label="Instagram">
               <Instagram className="h-5 w-5" />
             </a>
-            <a href="https://wa.me/1234567890?text=Hola%2C%20soy%20de%20%5BEmpresa%5D%20y%20tengo%20un%20presupuesto%20aproximado%20de%20%5BPresupuesto%5D.%20%5BMensaje%5D" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/50 hover:text-accent transition-colors" aria-label="WhatsApp">
+            <a href="https://wa.me/933784597?text=Hola%2C%20soy%20de%20%5BEmpresa%5D%20y%20tengo%20un%20presupuesto%20aproximado%20de%20%5BPresupuesto%5D.%20%5BMensaje%5D" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/50 hover:text-accent transition-colors" aria-label="WhatsApp">
               <MessageCircle className="h-5 w-5" />
             </a>
           </div>
