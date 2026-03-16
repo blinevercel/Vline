@@ -1,11 +1,21 @@
 "use client";
-import { Instagram, MessageCircle, Facebook, Music } from "lucide-react";
+import { Instagram, MessageCircle, Facebook } from "lucide-react";
 import { motion } from "framer-motion";
 
 const footerLinks = {
   Servicios: ["Producción", "Prototipos", "Logística"],
   Diseño: ["Acabados", "Corporativo", "Soporte"],
 };
+
+const TikTokIcon = () => (
+  <svg
+    className="h-5 w-5"
+    fill="currentColor"
+    viewBox="0 0 24 24"
+  >
+    <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.26 6.26 0 0 0-5.63 3.14 6.27 6.27 0 0 0 10.55 4.75 6.27 6.27 0 0 0 1.81-6.33 6.27 6.27 0 0 0-6.03-4.67 6.27 6.27 0 0 0-4.75 2.04V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.26 6.26 0 0 0-5.63 3.14 6.27 6.27 0 0 0 10.55 4.75 6.27 6.27 0 0 0 1.81-6.33" />
+  </svg>
+);
 
 const Footer = () => {
   return (
@@ -60,7 +70,7 @@ const Footer = () => {
               <Instagram className="h-5 w-5" />
             </a>
             <a href="https://tiktok.com" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/50 hover:text-accent transition-colors" aria-label="TikTok">
-              <Music className="h-5 w-5" />
+              <TikTokIcon />
             </a>
             <a href="https://facebook.com" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/50 hover:text-accent transition-colors" aria-label="Facebook">
               <Facebook className="h-5 w-5" />
