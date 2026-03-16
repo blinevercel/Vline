@@ -55,7 +55,7 @@ const HeroSection = () => {
               Solicitar cotización
             </Button>
             <Button variant="hero-outline" size="lg" asChild>
-              <a href="https://wa.me/1234567890?text=Hola%2C%20me%20gustar%C3%ADa%20solicitar%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20empaques." target="_blank" rel="noopener noreferrer">
+              <a href="https://wa.me/933784597?text=Hola%2C%20me%20gustar%C3%ADa%20solicitar%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20empaques." target="_blank" rel="noopener noreferrer">
                 <MessageCircle className="mr-2 h-5 w-5" />
                 WhatsApp
               </a>
