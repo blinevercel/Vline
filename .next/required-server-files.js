@@ -100,7 +100,7 @@ self.__SERVER_FILES_MANIFEST={
         "transform": "lodash/{{member}}"
       }
     },
-    "outputFileTracingRoot": "C:\\Users\\retir\\OneDrive\\Escritorio\\Bline\\premium-packaging-showcase-main",
+    "outputFileTracingRoot": "C:\\Users\\retir\\OneDrive\\Escritorio\\Bline\\blinedev",
     "cacheComponents": false,
     "cacheLife": {
       "default": {
@@ -293,11 +293,11 @@ self.__SERVER_FILES_MANIFEST={
     "bundlePagesRouterDependencies": false,
     "configFileName": "next.config.mjs",
     "turbopack": {
-      "root": "C:\\Users\\retir\\OneDrive\\Escritorio\\Bline\\premium-packaging-showcase-main"
+      "root": "C:\\Users\\retir\\OneDrive\\Escritorio\\Bline\\blinedev"
     },
     "distDirRoot": ".next"
   },
-  "appDir": "C:\\Users\\retir\\OneDrive\\Escritorio\\Bline\\premium-packaging-showcase-main",
+  "appDir": "C:\\Users\\retir\\OneDrive\\Escritorio\\Bline\\blinedev",
   "relativeAppDir": "",
   "files": [
     ".next\\routes-manifest.json",
