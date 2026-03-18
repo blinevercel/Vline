@@ -1,6 +1,8 @@
 "use client";
 import { Instagram, MessageCircle } from "lucide-react";
 import { motion } from "framer-motion";
+import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
+import { faTiktok, faFacebook } from "@fortawesome/free-brands-svg-icons";
 
 const footerLinks = {
   Servicios: ["Producción", "Prototipos", "Logística"],
@@ -19,7 +21,7 @@ const Footer = () => {
             viewport={{ once: false }}
             className="md:col-span-2"
           >
-            <img src="/bline-logo.png" alt="B-Line Studio Logo" className="h-10 w-auto object-contain mb-4" />
+            <img src="/bline-logo2.png" alt="B-Line Studio Logo" className="h-10 w-auto object-contain mb-4" />
             <p className="text-primary-foreground/60 text-sm max-w-sm leading-relaxed">
               Empaques personalizados premium elaborados para marcas que exigen calidad y velocidad.
             </p>
@@ -56,10 +58,16 @@ const Footer = () => {
             © {new Date().getFullYear()} Premier Pack & Wrap. Todos los derechos reservados.
           </p>
           <div className="flex items-center gap-4">
-            <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/50 hover:text-accent transition-colors" aria-label="Instagram">
+            <a href="https://web.facebook.com/people/B-Line-Studio/61586446046822/?mibextid=wwXIfr&rdid=Mze6cEUbFXCwpDJG&share_url=https%3A%2F%2Fweb.facebook.com%2Fshare%2F1Coii61MWc%2F%3Fmibextid%3DwwXIfr%26_rdc%3D1%26_rdr" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/50 hover:text-accent transition-colors" aria-label="Facebook">
+              <FontAwesomeIcon icon={faFacebook} className="h-5 w-5" />
+            </a>
+            <a href="https://www.instagram.com/blinestudio.pe?igsh=cnIwcXR5cmxyYmNt" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/50 hover:text-accent transition-colors" aria-label="Instagram">
               <Instagram className="h-5 w-5" />
             </a>
-            <a href="https://wa.me/933784597?text=Hola%2C%20soy%20de%20%5BEmpresa%5D%20y%20tengo%20un%20presupuesto%20aproximado%20de%20%5BPresupuesto%5D.%20%5BMensaje%5D" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/50 hover:text-accent transition-colors" aria-label="WhatsApp">
+            <a href="https://www.tiktok.com/@bline.studio?_r=1&_t=ZS-94ilCHvpCER" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/50 hover:text-accent transition-colors" aria-label="TikTok">
+              <FontAwesomeIcon icon={faTiktok} className="h-5 w-5" />
+            </a>
+            <a href="https://wa.me/933784597" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/50 hover:text-accent transition-colors" aria-label="WhatsApp">
               <MessageCircle className="h-5 w-5" />
             </a>
           </div>
