@@ -21,7 +21,7 @@ const Footer = () => {
             viewport={{ once: false }}
             className="md:col-span-2"
           >
-            <img src="/bline-logo2.png" alt="B-Line Studio Logo" className="h-10 w-auto object-contain mb-4" />
+            <img src="/bline-logo2.png" alt="B-Line Studio Logo" className="h-20 w-auto object-contain mb-4" />
             <p className="text-primary-foreground/60 text-sm max-w-sm leading-relaxed">
               Empaques personalizados premium elaborados para marcas que exigen calidad y velocidad.
             </p>
@@ -58,13 +58,13 @@ const Footer = () => {
             © {new Date().getFullYear()} Premier Pack & Wrap. Todos los derechos reservados.
           </p>
           <div className="flex items-center gap-4">
-            <a href="https://web.facebook.com/people/B-Line-Studio/61586446046822/?mibextid=wwXIfr&rdid=Mze6cEUbFXCwpDJG&share_url=https%3A%2F%2Fweb.facebook.com%2Fshare%2F1Coii61MWc%2F%3Fmibextid%3DwwXIfr%26_rdc%3D1%26_rdr" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/50 hover:text-accent transition-colors" aria-label="Facebook">
+            <a href="https://web.facebook.com/people/B-Line-Studio/61586446046822/" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/50 hover:text-accent transition-colors" aria-label="Facebook">
               <FontAwesomeIcon icon={faFacebook} className="h-5 w-5" />
             </a>
-            <a href="https://www.instagram.com/blinestudio.pe?igsh=cnIwcXR5cmxyYmNt" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/50 hover:text-accent transition-colors" aria-label="Instagram">
+            <a href="https://www.instagram.com/blinestudio.pe" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/50 hover:text-accent transition-colors" aria-label="Instagram">
               <Instagram className="h-5 w-5" />
             </a>
-            <a href="https://www.tiktok.com/@bline.studio?_r=1&_t=ZS-94ilCHvpCER" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/50 hover:text-accent transition-colors" aria-label="TikTok">
+            <a href="https://www.tiktok.com/@bline.studio" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/50 hover:text-accent transition-colors" aria-label="TikTok">
               <FontAwesomeIcon icon={faTiktok} className="h-5 w-5" />
             </a>
             <a href="https://wa.me/933784597" target="_blank" rel="noopener noreferrer" className="text-primary-foreground/50 hover:text-accent transition-colors" aria-label="WhatsApp">
