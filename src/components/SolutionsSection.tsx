@@ -5,7 +5,7 @@ import solutionsPackaging from "@/assets/solutions-packaging.jpg";
 import solutionsOffice from "@/assets/solutions-office.png";
 import solutionsBranding from "@/assets/solutions-branding.jpg";
 import solucionescar from "@/assets/soluciones-car.png";
-import solucionescolores from "@/assets/soluciones-colores.jpeg";
+import solucionescolores from "@/assets/soluciones-colores.png";
 import { motion } from "framer-motion";
 
 const solutions = [
