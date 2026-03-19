@@ -70,7 +70,7 @@ const SolutionsSection = () => {
             >
               <div className="aspect-[4/3] overflow-hidden">
                 <img
-                  src={sol.image.src}
+                  src={typeof sol.image === "string" ? sol.image : sol.image.src}
                   alt={sol.alt}
                   className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   loading="lazy"
