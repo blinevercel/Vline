@@ -30,7 +30,7 @@ const solutions = [
     alt: "Servicio de car wrapping premium",
   },
   {
-    title: "Diseño Personalizado",
+    title: "Diseño y Producción de protitpos",
     description:
       "Del concepto a la pieza final. Diseñamos empaques y materiales a medida para que el resultado sea exactamente lo que tenías en mente.",
     image: solucionescolores,
