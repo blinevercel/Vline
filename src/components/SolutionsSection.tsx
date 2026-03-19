@@ -2,6 +2,7 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 import solutionsPackaging from "@/assets/solutions-packaging.jpg";
+import solutionsOfficeBranding from "@/assets/solutions-office-branding.jpg";
 import solutionsBranding from "@/assets/solutions-branding.jpg";
 import solucionescar from "@/assets/soluciones-car.png";
 import solucionescolores from "@/assets/soluciones-colores.jpeg";
@@ -14,6 +15,13 @@ const solutions = [
       "Cajas, packaging de regalo y presentaciones de producto que hacen que tu marca se vea exactamente como la imaginas.",
     image: solutionsPackaging,
     alt: "Empaques personalizados premium",
+  },
+  {
+    title: "Office Branding",
+    description:
+      "Identidad corporativa completa: tarjetas de presentación, membretados, carpetas y materiales de oficina que reflejan la profesionalidad de tu marca.",
+    image: solutionsOfficeBranding,
+    alt: "Office branding y materiales corporativos",
   },
   {
     title: "Branding corporativo",
@@ -47,7 +55,7 @@ const SolutionsSection = () => {
   return (
     <section id="services" className="py-24 lg:py-32 bg-secondary">
       <div className="container mx-auto px-4 lg:px-8">
-        <div className="grid md:grid-cols-2 gap-8">
+        <div className="flex flex-wrap justify-center gap-8">
           {solutions.map((sol, index) => (
             <motion.div
               key={sol.title}
@@ -55,7 +63,11 @@ const SolutionsSection = () => {
               whileInView={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: index * 0.15 }}
               viewport={{ once: false }}
-              className="group bg-background rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300"
+              className={`group bg-background rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-shadow duration-300 ${
+                solutions.length % 2 === 1 && index === solutions.length - 1
+                  ? "w-full md:w-[calc(50%-1rem)]"
+                  : "w-full md:w-[calc(50%-1rem)]"
+              }`}
             >
               <div className="aspect-[4/3] overflow-hidden">
                 <img
