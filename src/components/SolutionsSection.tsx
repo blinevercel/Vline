@@ -2,7 +2,6 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
 import solutionsPackaging from "@/assets/solutions-packaging.jpg";
-import solutionsOfficeBranding from "@/assets/solutions-office-branding.jpg";
 import solutionsBranding from "@/assets/solutions-branding.jpg";
 import solucionescar from "@/assets/soluciones-car.png";
 import solucionescolores from "@/assets/soluciones-colores.jpeg";
@@ -20,7 +19,7 @@ const solutions = [
     title: "Office Branding",
     description:
       "Identidad corporativa completa: tarjetas de presentación, membretados, carpetas y materiales de oficina que reflejan la profesionalidad de tu marca.",
-    image: solutionsOfficeBranding,
+    image: { src: "https://images.unsplash.com/photo-1589939705066-5470cc7475f0?w=800&q=80" },
     alt: "Office branding y materiales corporativos",
   },
   {
